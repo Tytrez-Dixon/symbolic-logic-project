@@ -65,56 +65,60 @@ def biconditional(variable_p, variable_q):
 # Reproduce truth tables to verify function of the preceding methods
 # --------------------------------------------------------------------
 
+# # Short-hand variables to represent true and false, respectively
+# T = True
+# F = False
+
 # # Conjunction truth table
 # print()
 # print("Conjunction")
 # print("--------------")
-# print(conjunction(True,  True))
-# print(conjunction(True,  False))
-# print(conjunction(False, True))
-# print(conjunction(False, False))
+# print(conjunction(T, T))
+# print(conjunction(T, F))
+# print(conjunction(F, T))
+# print(conjunction(F, F))
 
 # # Verify correct function of negation()
 # print()
 # print("Negation of Conjunction")
 # print("-------------------------")
-# print(negation(conjunction(True,  True)))
-# print(negation(conjunction(True,  False)))
-# print(negation(conjunction(False,  True)))
-# print(negation(conjunction(False,  False)))
+# print(negation(conjunction(T, T)))
+# print(negation(conjunction(T, F)))
+# print(negation(conjunction(F, T)))
+# print(negation(conjunction(F, F)))
 
 # # Disjunction truth table
 # print()
 # print("Disjunction")
 # print("--------------")
-# print(disjunction(True,  True))
-# print(disjunction(True,  False))
-# print(disjunction(False, True))
-# print(disjunction(False, False))
+# print(disjunction(T, T))
+# print(disjunction(T, F))
+# print(disjunction(F, T))
+# print(disjunction(F, F))
 
 # # Exclusive or truth table
 # print()
 # print("Exlcusive Or")
 # print("--------------")
-# print(exclusive_or(True,  True))
-# print(exclusive_or(True,  False))
-# print(exclusive_or(False, True))
-# print(exclusive_or(False, False))
+# print(exclusive_or(T, T))
+# print(exclusive_or(T, F))
+# print(exclusive_or(F, T))
+# print(exclusive_or(F, F))
 
 # # Conditional truth table
 # print()
 # print("Conditional")
 # print("--------------")
-# print(conditional(True,  True))
-# print(conditional(True,  False))
-# print(conditional(False, True))
-# print(conditional(False, False))
+# print(conditional(T, T))
+# print(conditional(T, F))
+# print(conditional(F, T))
+# print(conditional(F, F))
 
 # # Biconditional truth table
 # print()
 # print("Biconditional")
 # print("--------------")
-# print(biconditional(True,  True))
-# print(biconditional(True,  False))
-# print(biconditional(False, True))
-# print(biconditional(False, False))
+# print(biconditional(T, T))
+# print(biconditional(T, F))
+# print(biconditional(F, T))
+# print(biconditional(F, F))
