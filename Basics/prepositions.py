@@ -2,7 +2,7 @@
 -------------------------------------------------------------------------------
 Author: Tytrez Dixon
 Date Created: 12/22/2026
-Date Modified:
+Date Modified: 12/29/2026
 
 This file is an attempt to build compound prepositions seen in symbolic logic.
 Basic prepositions are created using the operation methods, and then
@@ -60,14 +60,16 @@ def biconditional(variable_p, variable_q):
     '''
     return variable_p is variable_q
 
+# Add isTautology and isContradiction functions
+
 
 # --------------------------------------------------------------------
 # Reproduce truth tables to verify function of the preceding methods
 # --------------------------------------------------------------------
 
-# # Short-hand variables to represent true and false, respectively
-# T = True
-# F = False
+# Short-hand variables to represent true and false, respectively
+T = True
+F = False
 
 # # Conjunction truth table
 # print()
@@ -122,3 +124,62 @@ def biconditional(variable_p, variable_q):
 # print(biconditional(T, F))
 # print(biconditional(F, T))
 # print(biconditional(F, F))
+
+
+# Compound Preposition: (p v q) -> (p ⊕ q)
+
+# Truth Table A:
+# p      q     (p v q)    (p ⊕ q)     (p v q) -> (p ⊕ q)
+# ----------------------------------------------------------
+# T      T        T          F                 F
+# T      F        T          T                 T
+# F      T        T          T                 T
+# F      F        F          F                 T
+
+# First row of Truth Table A: Compound prepopsition should be false
+print()
+print("Compound Preposition Column for Truth Table A")
+print("----------------------------------------------")
+print(conditional(disjunction(T, T), exclusive_or(T, T)))
+
+# Second row of Truth Table A: Compound prepopsition should be true
+print()
+print(conditional(disjunction(T, F), exclusive_or(T, F)))
+
+# Third row of Truth Table A: Compound prepopsition should be true
+print()
+print(conditional(disjunction(F, T), exclusive_or(F, T)))
+
+# Fourth row of Truth Table : Compound prepopsition should be true
+print()
+print(conditional(disjunction(F, F), exclusive_or(F, F)))
+print()
+print()
+
+
+# Compound Preposition: p v (p ^ q)
+
+# Truth Table B:
+# p      q     (p ^ q)    p v (p ^ q)
+# ------------------------------------
+# T      T        T          T
+# T      F        F          T
+# F      T        F          F
+# F      F        F          F
+
+# First row of Truth Table B: Compound prepopsition should be true
+print("Compound Preposition Column (4th Column) for Truth Table B")
+print("-------------------------------------------------------------")
+print(disjunction(T, conjunction(T, T)))
+print()
+
+# Second row of Truth Table B: Compound prepopsition should be true
+print(disjunction(T, conjunction(T, F)))
+print()
+
+# Third row of Truth Table B: Compound prepopsition should be false
+print(disjunction(F, conjunction(F, T)))
+print()
+
+# Fourth row of Truth Table B: Compound prepopsition should be false
+print(disjunction(F, conjunction(F, F)))
